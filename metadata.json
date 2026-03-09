@@ -1,0 +1,7 @@
+{
+  "name": "Uffa!",
+  "description": "Dashboard finanziaria per il monitoraggio delle utenze con analisi automatica dei prezzi materia prima e controllo conformità.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
